@@ -10,7 +10,7 @@
 - mini-resource-monitor → MiniMonitor.exe
 - mini-capture → MiniCapture.exe
 - mini-mp3-maker → MiniMP3Maker.exe
-- mini-tv-link → MiniTVLink.exe (PC 전용)
+- mini-tv-link → MiniTVLink.exe (자동 업데이트는 PC 전용; 같은 릴리스의 ESP8266·4MB BIN·고지·재연결 자료는 수동 설치용 첨부)
 - mini-viewer → MiniViewer.exe
 
 공개 태그는 `앱-ID/v버전`입니다. 태그는 이 공개 저장소의 배포 기록 커밋을 가리키며 비공개 소스 커밋과 별개입니다. 버전은 숫자 2~4부분으로 비교합니다. Capture 표시 버전 `1.2`와 내부 Cargo `1.2.0`을 구분합니다. 동일·이전 버전은 설치하지 않습니다. 공동 `releases/latest`는 사용하지 않습니다.

@@ -30,3 +30,5 @@ MiniTV Link PC 1.3.0은 Codex·Claude 동시 표시와 Claude 5시간·주간 �
 Mini Monitor 1.5·1.6은 URL 검사 오류 때문에 새 EXE를 내려받지 못합니다. 앱을 Exit로 종료하고 현재 경로의 MiniMonitor.exe만 1.8로 한 번 수동 교체하세요. 설정·인증 폴더는 유지합니다. 1.8은 다른 앱·임의 URL을 허용하지 않고 Rust 다운로드 URL의 인코딩 검사를 수정합니다.
 
 Mini Monitor 1.8의 Disconnect는 확인 후 이 앱 전용 Codex 로그인 정보를 초기화합니다. 연결되지 않은 상태에서도 사용할 수 있습니다. 업데이트 자체는 로그인·창 좌표·일반 설정을 유지합니다.
+
+MiniTV Link 1.3.1은 PC EXE와 ESP8266·4MB 펌웨어를 함께 제공합니다. 기존 맞춤 펌웨어 기기는 [설치 순서](docs/MINITV-1.3.1.md)에 따라 펌웨어를 먼저 적용한 뒤 PC를 업데이트하세요. PC 자동 업데이트는 기기를 플래시하지 않습니다. Codex·Claude 전용 계정은 개별 탭에서 관리하며 필요한 공식 도구는 최초 설정 시 다운로드합니다.
