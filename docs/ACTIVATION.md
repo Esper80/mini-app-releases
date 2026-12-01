@@ -1,5 +1,12 @@
 # 공개 업데이트 운영 기록
 
+## Mini Monitor 1.13 안정 목록 — 2026-12-01 KST
+
+- Codex·Claude 주간 잔여량과 계정별 도구 다운로드 진행률을 표시합니다.
+- [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-resource-monitor/v1.13)의 Windows x64 MiniMonitor.exe는 4243968바이트이며 SHA-256은 04222fa84e59929b1144d9b0304185c8c4e3b50e6ef28c1ba91e88f486070de3입니다. 카탈로그 커밋은 181daf5dfad75d3cf42a64e9bf0cf3dbfe5cdb62입니다. 익명으로 다시 받은 파일을 검증 후보와 대조했습니다.
+- Monitor 항목을 1.13으로 갱신하고 기존 운영 키로 여섯 앱 항목을 서명 검증했습니다. 다른 다섯 앱의 버전·해시·크기·태그를 대조했습니다.
+- 생성 KST 2026-12-01 16:57:04, 만료 KST 2027-02-28 16:57:04. 서명 목록 SHA-256 72a046b8cbb30b009c65c3870d5867ce9515f5490e92e224e7886a7092565bd1.
+
 ## Mini Viewer 1.1.5 안정 목록 — 2026-11-28 KST
 
 - [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-viewer/v1.1.5)의 카탈로그 커밋은 `99aaabf08a35388174baebc9ce98e0a5c02a681c`입니다. Windows x64 MiniViewer.exe는 2,252,800바이트이며 SHA-256은 `a70cf2f31a0bb64ce9b6adddeaddb50324caa4dbfbf8d4752fd19a667d397b2a`입니다. 초안과 정식 공개 자산을 내려받아 같은 빌드와 대조했습니다.
