@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "app": "mini-tv-link",
+  "installation": "manual-device-firmware",
+  "product": "MiniTVLink-ESP8266-4MB",
+  "board": "esp8266-4mb",
+  "dashboardProtocol": 3,
+  "version": "1.0.2-dashboard.12-public-rc1",
+  "tag": "mini-tv-link/firmware/v1.0.2-dashboard.12-public-rc1",
+  "filename": "MiniTVLink-esp8266-1.0.2-dashboard.12-public-rc1.bin",
+  "sha256": "5da8d930a4345e0682e61297208bc1e82e30347a5c540df871ed0c92366e570b",
+  "size": 833600,
+  "requiredAssets": [
+    "MiniTVLink-firmware-notices.zip",
+    "MiniTVLink-esp8266-relink.zip",
+    "INSTALL-firmware-dashboard.12.ko.md",
+    "SHA256SUMS.txt"
+  ]
+}

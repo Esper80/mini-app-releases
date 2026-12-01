@@ -15,6 +15,8 @@
 
 공개 태그는 `앱-ID/v버전`입니다. 태그는 이 공개 저장소의 배포 기록 커밋을 가리키며 비공개 소스 커밋과 별개입니다. 버전은 숫자 2~4부분으로 비교합니다. Capture 표시 버전 `1.2`와 내부 Cargo `1.2.0`을 구분합니다. 동일·이전 버전은 설치하지 않습니다. 공동 `releases/latest`는 사용하지 않습니다.
 
+TV의 **펌웨어만** 별도로 게시할 때는 `mini-tv-link/firmware/v펌웨어식별자` 태그를 사용하고 `releases/firmware/mini-tv-link.json`에 보드·파일·해시·크기를 기록합니다. 펌웨어 식별자는 기기의 정확한 버전 문자열을 사용합니다. 이 기록은 PC 자동 업데이트 목록이 아니며 `releases/catalog.json`의 PC 항목과 `updates/stable.json`은 변경하지 않습니다. BIN·펌웨어 고지·해당 BIN에 대응하는 재연결 자료·설치 안내·해시 파일을 초안에 올려 전체 재다운로드로 대조한 뒤 정식 게시하고 익명 다운로드를 확인합니다. 펌웨어 전용 릴리스는 공동 Latest로 지정하지 않습니다.
+
 ## 업데이트 목록과 서명
 
 클라이언트는 익명으로 `https://raw.githubusercontent.com/Esper80/mini-app-releases/main/updates/stable.json`을 읽습니다. 개발자 토큰은 앱에 넣지 않습니다.
