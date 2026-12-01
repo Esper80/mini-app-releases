@@ -10,12 +10,12 @@
       "size": 164054700
     },
     "mini-resource-monitor": {
-      "version": "1.12",
+      "version": "1.13",
       "arch": "win-x64",
       "filename": "MiniMonitor.exe",
-      "tag": "mini-resource-monitor/v1.12",
-      "sha256": "f4e19fcd21f17c2e6fac443f24dee956922c24bbd7b8cbfb4233fa3fa62fb338",
-      "size": 4130304
+      "tag": "mini-resource-monitor/v1.13",
+      "sha256": "04222fa84e59929b1144d9b0304185c8c4e3b50e6ef28c1ba91e88f486070de3",
+      "size": 4243968
     },
     "mini-capture": {
       "version": "1.3",
