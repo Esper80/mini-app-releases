@@ -1,5 +1,13 @@
 # 공개 업데이트 운영 기록
 
+## MiniTV Link 1.3.2 안정 목록 — 2026-12-03 KST
+
+- Codex 5시간·주간 전송과 dashboard.15 두 열 게이지를 제공합니다. 펌웨어는 별도 수동 설치이며 PC updater는 기기를 플래시하지 않습니다.
+- [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-tv-link/v1.3.2)의 자산 7개를 초안과 정식 익명 다운로드로 대조했습니다. PC EXE는 52,338,213바이트, SHA256 `51fba7b81580ec726c025ed24ba159038af43c1d93c4545273e44abb79196508`입니다.
+- 기존 운영 키로 서명하고 여섯 앱 항목과 TV 기존 엔진을 검증했습니다. MiniTV Link 항목만 1.3.1→1.3.2로 바꾸고 다른 다섯 앱 항목은 유지했습니다.
+- 생성 KST 2026-12-03 17:41:40, 만료 KST 2027-03-02 17:41:40. 서명 목록 SHA256 `f4822479cfbea0d8de1608ef53f0d940b3e07d5d420dcb5c2bfdad9094219f97`.
+
+
 ## Mini Monitor 1.13 안정 목록 — 2026-12-01 KST
 
 - Codex·Claude 주간 잔여량과 계정별 도구 다운로드 진행률을 표시합니다.
