@@ -34,12 +34,12 @@
       "size": 26693120
     },
     "mini-tv-link": {
-      "version": "1.3.3",
+      "version": "1.3.4",
       "arch": "win-x64",
       "filename": "MiniTVLink.exe",
-      "tag": "mini-tv-link/v1.3.3",
-      "sha256": "0d531aaaeb669c9f84e8510d593f154190bfc941edb09def384287cf5415badd",
-      "size": 52359044
+      "tag": "mini-tv-link/v1.3.4",
+      "sha256": "69305f2d0ab8d0fc85bd45c7ebca69a052cb2621ee5babd8e58bc54a8fe009fd",
+      "size": 52380369
     },
     "mini-viewer": {
       "version": "1.1.5",
