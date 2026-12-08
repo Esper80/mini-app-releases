@@ -1,5 +1,13 @@
 # 공개 업데이트 운영 기록
 
+## MiniTV Link 1.3.3 안정 목록 — 2026-12-08 KST
+
+- Claude 5시간 정보가 없을 때 Fable 전용 한도를 파란 게이지와 FABLE 글자로 표시하는 dashboard.16을 제공합니다. 펌웨어는 별도 수동 설치이며 PC updater는 기기를 플래시하지 않습니다.
+- [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-tv-link/v1.3.3)의 자산 7개를 초안과 정식 익명 다운로드로 대조했습니다. PC EXE는 52,359,044바이트, SHA256 `0d531aaaeb669c9f84e8510d593f154190bfc941edb09def384287cf5415badd`입니다.
+- 기존 운영 키로 서명하고 여섯 앱 항목과 TV 기존 엔진을 검증했습니다. MiniTV Link 항목만 1.3.2→1.3.3로 바꾸고 다른 다섯 앱 항목은 유지했습니다.
+- 생성 KST 2026-12-08 14:00:53, 만료 KST 2027-03-07 14:00:53. 서명 목록 SHA256 `c106ab7679e25c5332c817031fca5fc06694ac58e6f248c04831497cfa448753`.
+
+
 ## MiniTV Link 1.3.2 안정 목록 — 2026-12-03 KST
 
 - Codex 5시간·주간 전송과 dashboard.15 두 열 게이지를 제공합니다. 펌웨어는 별도 수동 설치이며 PC updater는 기기를 플래시하지 않습니다.
