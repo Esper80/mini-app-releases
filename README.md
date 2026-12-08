@@ -12,7 +12,7 @@ Windows x64 앱의 공식 배포 저장소입니다. 실행파일 이름은 버�
 | MiniTV Link 펌웨어 | dashboard.18 · ESP8266/4MB | [펌웨어 BIN](https://github.com/Esper80/mini-app-releases/releases/download/mini-tv-link/v1.3.4/MiniTVLink-esp8266-1.0.2-dashboard.18-public-rc1.bin) | [설치 안내](docs/MINITV-FIRMWARE-dashboard.18.md) · [필수 자료](https://github.com/Esper80/mini-app-releases/releases/tag/mini-tv-link/v1.3.4) |
 | Mini Viewer | 1.1.5 | [MiniViewer.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-viewer%2Fv1.1.5/MiniViewer.exe) | [릴리스 설명](https://github.com/Esper80/mini-app-releases/releases/tag/mini-viewer/v1.1.5) |
 
-PC 공개 업데이트는 `updates/stable.json`의 서명된 앱별 안정 목록을 사용합니다. MiniTV Link PC 안정 버전은 1.3.3이며, 기기 펌웨어는 별도 수동 설치입니다. 생성·만료 시각과 검증 내역은 [운영 기록](docs/ACTIVATION.md)을 확인하세요.
+PC 공개 업데이트는 `updates/stable.json`의 서명된 앱별 안정 목록을 사용합니다. MiniTV Link PC 안정 버전은 1.3.4이며, 기기 펌웨어는 별도 수동 설치입니다. 생성·만료 시각과 검증 내역은 [운영 기록](docs/ACTIVATION.md)을 확인하세요.
 
 Mini Capture 1.3, Mini MP3 Maker 1.3.0, Mini Monitor 1.13은 앱에서 업데이트 확인으로 받을 수 있습니다.
 
