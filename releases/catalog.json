@@ -38,8 +38,8 @@
       "arch": "win-x64",
       "filename": "MiniTVLink.exe",
       "tag": "mini-tv-link/v1.3.4",
-      "sha256": "69305f2d0ab8d0fc85bd45c7ebca69a052cb2621ee5babd8e58bc54a8fe009fd",
-      "size": 52380369
+      "sha256": "a67cf798196b8d3791dd08cbb303a48807a111a2cf9b4fde379c3577dd9ff5ee",
+      "size": 52382175
     },
     "mini-viewer": {
       "version": "1.1.5",
