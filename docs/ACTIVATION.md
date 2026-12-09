@@ -1,5 +1,11 @@
 # 공개 업데이트 운영 기록
 
+## Mini Viewer 1.2.0 안정 목록 — 2026-12-09 KST
+
+- [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-viewer/v1.2.0)의 카탈로그 커밋은 533099d27cdeb15dffc088dea7991dcb5b0bfc63 입니다. Windows x64 MiniViewer.exe는 2458112바이트이며 SHA-256은 ce67faeb3c614379731832b757eb740053af4e3ce79f78234fa9df1a85755f88 입니다. 공식 자산을 익명으로 다시 내려받아 검증 후보와 대조했습니다.
+- 기존 운영 키로 서명하고 Mini Viewer와 기존 5개 앱의 항목을 검증했습니다.
+- 생성 KST 2026-12-09 18:31:59, 만료 KST 2027-03-08 18:31:59 입니다. 서명 목록 SHA-256은 6a7e51b34b02dd581946562ca4107bca90c9c5b9fed1c4cfce0d197511970fe3 입니다.
+
 ## MiniTV Link 1.3.4 안정 목록 — 2026-12-08 KST
 
 - Claude 전체 2분 조회와 요청 제한 복구, Claude 5분 유효기간을 적용한 dashboard.18을 제공합니다. 펌웨어는 별도 수동 설치이며 PC updater는 기기를 플래시하지 않습니다.
