@@ -9,7 +9,7 @@ Windows x64 앱의 공식 배포 저장소입니다. 실행파일 이름은 버�
 | Mini Capture | 1.3 | [MiniCapture.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-capture/v1.3/MiniCapture.exe) | [릴리스 설명](https://github.com/Esper80/mini-app-releases/releases/tag/mini-capture/v1.3) |
 | Mini MP3 Maker | 1.3.0 | [MiniMP3Maker.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-mp3-maker/v1.3.0/MiniMP3Maker.exe) | [릴리스·필수 자료](https://github.com/Esper80/mini-app-releases/releases/tag/mini-mp3-maker/v1.3.0) |
 | MiniTV Link PC | 1.3.4 | [MiniTVLink.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-tv-link/v1.3.4/MiniTVLink.exe) | [릴리스·필수 자료](https://github.com/Esper80/mini-app-releases/releases/tag/mini-tv-link/v1.3.4) |
-| MiniTV Link 펌웨어 | dashboard.18 · ESP8266/4MB | [펌웨어 BIN](https://github.com/Esper80/mini-app-releases/releases/download/mini-tv-link/v1.3.4/MiniTVLink-esp8266-1.0.2-dashboard.18-public-rc1.bin) | [설치 안내](docs/MINITV-FIRMWARE-dashboard.18.md) · [필수 자료](https://github.com/Esper80/mini-app-releases/releases/tag/mini-tv-link/v1.3.4) |
+| MiniTV Link 펌웨어 | dashboard.19 · ESP8266/4MB | [펌웨어 BIN](https://github.com/Esper80/mini-app-releases/releases/download/mini-tv-link/firmware/v1.0.2-dashboard.19-public-rc1/MiniTVLink-esp8266-1.0.2-dashboard.19-public-rc1.bin) | [설치 안내](docs/MINITV-FIRMWARE-dashboard.19.md) · [필수 자료](https://github.com/Esper80/mini-app-releases/releases/tag/mini-tv-link/firmware/v1.0.2-dashboard.19-public-rc1) |
 | Mini Viewer | 1.1.5 | [MiniViewer.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-viewer%2Fv1.1.5/MiniViewer.exe) | [릴리스 설명](https://github.com/Esper80/mini-app-releases/releases/tag/mini-viewer/v1.1.5) |
 
 PC 공개 업데이트는 `updates/stable.json`의 서명된 앱별 안정 목록을 사용합니다. MiniTV Link PC 안정 버전은 1.3.4이며, 기기 펌웨어는 별도 수동 설치입니다. 생성·만료 시각과 검증 내역은 [운영 기록](docs/ACTIVATION.md)을 확인하세요.
@@ -26,10 +26,10 @@ Audio의 LGPL 라이브러리 교체 자료와 MP3 Maker의 구성요소 원본 
 
 본체 소스·개인 설정·로그·인증 정보·서명 비밀키는 이 공개 저장소에 게시하지 않습니다. [공통 배포 절차](docs/PUBLISHING.md)를 먼저 읽으세요. 공동 저장소의 `releases/latest`를 앱별 최신 버전 판정에 사용하지 않습니다.
 
-MiniTV Link 1.3.4와 dashboard.18은 Claude 전체 사용량을 최소 2분 간격으로 조회하며 중복 요청과 429 재시도를 개선합니다. Claude 데이터는 원래 수집 시각에서 5분까지 유지하고 다른 항목의 주기와 기존 TV 화면을 유지합니다.
+MiniTV Link dashboard.19는 Claude 제목 오른쪽 %에 전체 주간 잔여량만 표시합니다. 5시간·Fable과 비교하지 않으며 주간 정보가 없거나 만료되면 다른 값으로 대체하지 않습니다. PC 1.3.4의 Claude 전체 2분 조회와 5분 데이터 유효기간, 기존 게이지·글꼴·색·시계·페이지와 다른 항목의 주기를 유지합니다.
 
 Mini Monitor 1.5·1.6은 URL 검사 오류 때문에 새 EXE를 내려받지 못합니다. 앱을 Exit로 종료하고 현재 경로의 MiniMonitor.exe만 1.8로 한 번 수동 교체하세요. 설정·인증 폴더는 유지합니다. 1.8은 다른 앱·임의 URL을 허용하지 않고 Rust 다운로드 URL의 인코딩 검사를 수정합니다.
 
 Mini Monitor 1.8의 Disconnect는 확인 후 이 앱 전용 Codex 로그인 정보를 초기화합니다. 연결되지 않은 상태에서도 사용할 수 있습니다. 업데이트 자체는 로그인·창 좌표·일반 설정을 유지합니다.
 
-MiniTV Link PC 1.3.4와 기기 펌웨어 dashboard.18을 함께 제공합니다. 기존 맞춤 펌웨어 기기는 [설치 안내](docs/MINITV-FIRMWARE-dashboard.18.md)에 따라 펌웨어를 먼저 수동 적용하세요. PC 자동 업데이트는 기기를 플래시하지 않습니다. 기존 PC 로그인·장비 선택·표시 설정을 유지합니다.
+MiniTV Link PC 1.3.4는 그대로 사용하며 기기 펌웨어 dashboard.19만 별도로 배포합니다. 기존 맞춤 펌웨어 기기는 [설치 안내](docs/MINITV-FIRMWARE-dashboard.19.md)에 따라 BIN을 수동 적용하세요. PC 자동 업데이트는 기기를 플래시하지 않습니다. 기존 PC 로그인·장비 선택·표시 설정을 유지합니다.
