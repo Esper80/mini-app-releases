@@ -10,7 +10,7 @@ Windows x64 앱의 공식 배포 저장소입니다. 실행파일 이름은 버�
 | Mini MP3 Maker | 1.3.0 | [MiniMP3Maker.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-mp3-maker/v1.3.0/MiniMP3Maker.exe) | [릴리스·필수 자료](https://github.com/Esper80/mini-app-releases/releases/tag/mini-mp3-maker/v1.3.0) |
 | MiniTV Link PC | 1.3.4 | [MiniTVLink.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-tv-link/v1.3.4/MiniTVLink.exe) | [릴리스·필수 자료](https://github.com/Esper80/mini-app-releases/releases/tag/mini-tv-link/v1.3.4) |
 | MiniTV Link 펌웨어 | dashboard.20 · ESP8266/4MB | [펌웨어 BIN](https://github.com/Esper80/mini-app-releases/releases/download/mini-tv-link/firmware/v1.0.2-dashboard.20-public-rc1/MiniTVLink-esp8266-1.0.2-dashboard.20-public-rc1.bin) | [설치 안내](docs/MINITV-FIRMWARE-dashboard.20.md) · [필수 자료](https://github.com/Esper80/mini-app-releases/releases/tag/mini-tv-link/firmware/v1.0.2-dashboard.20-public-rc1) |
-| Mini Viewer | 1.2.0 | [MiniViewer.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-viewer%2Fv1.2.0/MiniViewer.exe) | [릴리스 설명](https://github.com/Esper80/mini-app-releases/releases/tag/mini-viewer/v1.2.0) |
+| Mini Viewer | 1.2.1 | [MiniViewer.exe](https://github.com/Esper80/mini-app-releases/releases/download/mini-viewer%2Fv1.2.1/MiniViewer.exe) | [릴리스 설명](https://github.com/Esper80/mini-app-releases/releases/tag/mini-viewer/v1.2.1) |
 
 PC 공개 업데이트는 `updates/stable.json`의 서명된 앱별 안정 목록을 사용합니다. MiniTV Link PC 안정 버전은 1.3.4이며, 기기 펌웨어는 별도 수동 설치입니다. 생성·만료 시각과 검증 내역은 [운영 기록](docs/ACTIVATION.md)을 확인하세요.
 
