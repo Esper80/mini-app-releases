@@ -1,5 +1,12 @@
 # 공개 업데이트 운영 기록
 
+## Mini Monitor 1.15 안정 목록 — 2026-12-18 KST
+
+- 가로·세로 그래프와 지표의 바깥 여백을 3 DIP로 통일했습니다.
+- [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-resource-monitor/v1.15)의 카탈로그 커밋은 `87278de49dbf7f30aa5798445a1b3b9a544b660a`입니다. Windows x64 EXE 4,239,872바이트, SHA-256 `24cc45d1f51eaa09430d627c7cfdd15dd9e03159a12a343bedef0a5e642d5873`를 익명 재다운로드 파일과 대조했습니다.
+- 기존 운영 키로 서명하고 여섯 앱 항목을 검증했습니다. 다른 다섯 앱의 최신 안정 항목을 유지했습니다.
+- 생성 KST 2026-12-18 10:41:32, 만료 KST 2027-03-17 10:41:32. 서명 목록 SHA-256은 `11dd0afede10a3246b8fd56a124fdbd09d14d125238ccea64bdf06fb56868773`입니다.
+
 ## Mini Capture 1.4 안정 목록 — 2026-12-18 KST
 
 - [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-capture/v1.4)는 카탈로그 커밋 `b65f91e3c7d3d9fcbbf4a718384a16e46758403c`을 가리킵니다. Windows x64 `MiniCapture.exe`는 2827264바이트이며 FileVersion과 ProductVersion은 `1.4`, SHA-256은 `b4a550ae79e631ed7fd11e1ff720208f551044cd022de78c54ec286b0a087b9d`입니다. 공개 다운로드를 검사 후보와 대조했습니다.
