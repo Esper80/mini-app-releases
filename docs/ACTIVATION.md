@@ -1,5 +1,12 @@
 # 공개 업데이트 운영 기록
 
+## Mini Monitor 1.14 안정 목록 — 2026-12-18 KST
+
+- 그래프 전용 창과 우클릭 설정 메뉴를 제공합니다. 첫 행에 실행 버전을 표시합니다.
+- [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-resource-monitor/v1.14)의 카탈로그 커밋은 `478015327ea2626ac775ea80efba8c95c9650f8d`입니다. Windows x64 EXE는 4,239,360바이트이며 SHA-256은 `2fe82816163c37ad8153af8b027b6f75d64715f3d08d02b36df8a16f62648748`입니다. 세 공개 자산을 익명으로 내려받아 검증 후보와 대조했습니다.
+- 기존 운영 키로 서명하고 여섯 앱 항목을 검증했습니다. 다른 다섯 앱 항목은 동일합니다.
+- 생성 KST 2026-12-18 10:09:33, 만료 KST 2027-03-17 10:09:33. 서명 목록 SHA-256은 `1505cd8df62baddaee054212d35fe07c30314a2dd5aa8b02b442cdaa56da29f0`입니다.
+
 ## Mini Viewer 1.2.1 안정 목록 — 2026-12-10 KST
 
 - [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-viewer/v1.2.1)의 카탈로그 커밋은 6b52beb1c74e8d0b30207225fa8efad6aa0cd36e 입니다. Windows x64 MiniViewer.exe는 2461696바이트이며 SHA-256은 f736f649629391dd72087ad52e799acbc2be53fa26ab4a8a029a7e9c68434f27 입니다. 공식 자산을 익명으로 다시 내려받아 검증 후보와 대조했습니다.
