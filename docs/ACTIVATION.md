@@ -1,5 +1,12 @@
 # 공개 업데이트 운영 기록
 
+## Mini Capture 1.5 안정 목록 — 2026-12-18 KST
+
+- 실제 스크롤 화면의 중첩 확인과 불확실한 연결의 재시도를 개선했습니다. 고정 메뉴의 반복을 줄이고 진행률·취소와 응답하지 않는 캡처 작업의 종료를 보완했습니다.
+- [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-capture/v1.5)의 카탈로그 커밋은 `4e04bef84adf176fd307e6c9e3cdcd863107b29f`입니다. Windows x64 `MiniCapture.exe`는 2,908,160바이트, FileVersion과 ProductVersion은 `1.5`, SHA-256은 `af2a3531ded6fbb54dfd22894b8cbe171ea0f0a42a40c1fe77417326663da81a`입니다. 초안과 정식 공개 자산을 실제로 내려받아 검증 후보와 대조했습니다.
+- 기존 운영 키로 서명하고 여섯 앱의 항목을 검증했습니다. Mini Capture만 1.5로 갱신하고 Mini Monitor 1.15, Mini Viewer 1.3.0을 포함한 나머지 다섯 앱의 기존 안정 항목을 보존했습니다.
+- 생성 한국시간 2026-12-18 18:46:00, 만료 한국시간 2027-03-17 18:46:00입니다. 서명 목록 SHA-256은 `6cf468d55d17ed5dc72094501fd7473cd09f93663bc89157d08c50f3a711e4fd`입니다.
+
 ## Mini Monitor 1.15 안정 목록 — 2026-12-18 KST
 
 - 가로·세로 그래프와 지표의 바깥 여백을 3 DIP로 통일했습니다.
