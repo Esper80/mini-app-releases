@@ -42,12 +42,12 @@
       "size": 52382175
     },
     "mini-viewer": {
-      "version": "1.2.1",
+      "version": "1.3.0",
       "arch": "win-x64",
       "filename": "MiniViewer.exe",
-      "tag": "mini-viewer/v1.2.1",
-      "sha256": "f736f649629391dd72087ad52e799acbc2be53fa26ab4a8a029a7e9c68434f27",
-      "size": 2461696
+      "tag": "mini-viewer/v1.3.0",
+      "sha256": "b20f41dd2a6eb8b8ab3e67cda8cf355d93a5a6127e7aaefbd817b9ce935d04e0",
+      "size": 2504704
     }
   }
 }
