@@ -1,5 +1,11 @@
 # 공개 업데이트 운영 기록
 
+## Mini Capture 1.4 안정 목록 — 2026-12-18 KST
+
+- [공개 릴리스](https://github.com/Esper80/mini-app-releases/releases/tag/mini-capture/v1.4)는 카탈로그 커밋 `b65f91e3c7d3d9fcbbf4a718384a16e46758403c`을 가리킵니다. Windows x64 `MiniCapture.exe`는 2827264바이트이며 FileVersion과 ProductVersion은 `1.4`, SHA-256은 `b4a550ae79e631ed7fd11e1ff720208f551044cd022de78c54ec286b0a087b9d`입니다. 초안과 익명 공개 다운로드를 검사 후보와 대조했습니다.
+- 기존 운영 키로 서명하고 여섯 앱 항목을 검증했습니다. Mini Capture만 1.4로 갱신했으며 Mini Monitor 1.14를 포함한 나머지 다섯 앱의 기존 안정 항목을 보존했습니다.
+- 생성 한국시간 2026-12-18 10:20:58, 만료 한국시간 2027-03-17 10:20:58입니다. 서명 목록 SHA-256은 `04caaeb3c5098524cd6f2fb5e1b2eb3a0595f0c9101d6d9801879276647020f2`입니다.
+
 ## Mini Monitor 1.14 안정 목록 — 2026-12-18 KST
 
 - 그래프 전용 창과 우클릭 설정 메뉴를 제공합니다. 첫 행에 실행 버전을 표시합니다.
